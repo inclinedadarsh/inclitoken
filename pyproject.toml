@@ -21,3 +21,21 @@ dev = [
     "pre-commit>=4.5.1",
     "ruff>=0.14.14",
 ]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+lint.select = [
+  "E",
+  "F",
+  "W",
+  "I",
+  "UP",
+  "B",
+  "SIM",
+  "C4",
+  "TCH"
+]
+
+lint.ignore = ["B008"]
