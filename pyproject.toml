@@ -1,0 +1,17 @@
+[project]
+name = "inclitoken"
+version = "0.1.0"
+description = "Inclitoken is implementation of Byte Pair Encoding Tokenizer from scratch."
+readme = "README.md"
+authors = [
+    { name = "Adarsh Dubey", email = "dubeyadarshmain@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+inclitoken = "inclitoken:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
