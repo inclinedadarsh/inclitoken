@@ -7,7 +7,9 @@ authors = [
     { name = "Adarsh Dubey", email = "dubeyadarshmain@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "tqdm>=4.67.1",
+]
 
 [project.scripts]
 inclitoken = "inclitoken:main"
