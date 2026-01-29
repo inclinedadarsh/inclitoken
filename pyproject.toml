@@ -3,6 +3,8 @@ name = "inclitoken"
 version = "0.1.0"
 description = "Inclitoken is implementation of Byte Pair Encoding Tokenizer from scratch."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "Adarsh Dubey", email = "dubeyadarshmain@gmail.com" }
 ]
