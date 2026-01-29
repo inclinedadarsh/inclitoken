@@ -10,6 +10,10 @@ requires-python = ">=3.14"
 dependencies = [
     "tqdm>=4.67.1",
 ]
+keywords = ["bpetokenizer", "tokenizer", "byte pair encoding"]
+
+[project.urls]
+Repository = "https://github.com/inclinedadarsh/inclitoken"
 
 [project.scripts]
 inclitoken = "inclitoken:main"
